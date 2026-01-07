@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sri Balaji Auto Spares | Sahebganj, Belhar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #c40000;
+      color: #fff;
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffcccb;
+    }
+
+    section {
+      background: white;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    h2 {
+      color: #c40000;
+      border-bottom: 2px solid #c40000;
+      padding-bottom: 5px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .product-box {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 6px;
+      background: #fafafa;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 16px;
+      background: #c40000;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .btn:hover {
+      background: #a30000;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sri Balaji Auto Spares</h1>
+  <p>All Two-Wheeler Genuine Spare Parts</p>
+  <p>📍 Sahebganj, Belhar, Banka, Bihar</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome</h2>
+  <p>
+    Welcome to <strong>Sri Balaji Auto Spares</strong>, your trusted destination
+    for all two-wheeler spare parts in Sahebganj and Belhar.
+    We provide genuine parts at fair prices with reliable service.
+  </p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Sri Balaji Auto Spares is a well-known spare parts shop in
+    Banka district. We deal in spare parts for all major
+    motorcycle and scooter brands.
+    Customer satisfaction is our top priority.
+  </p>
+</section>
+
+<section id="products">
+  <h2>Our Products</h2>
+
+  <div class="products">
+    <div class="product-box">Engine Parts</div>
+    <div class="product-box">Brake & Clutch Parts</div>
+    <div class="product-box">Chain & Sprocket Set</div>
+    <div class="product-box">Electrical Parts</div>
+    <div class="product-box">Filters & Oils</div>
+    <div class="product-box">Bike Accessories</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Shop Name:</strong> Sri Balaji Auto Spares</p>
+  <p><strong>Address:</strong> Sahebganj, Belhar, Banka, Bihar</p>
+  <p><strong>Phone:</strong> +91 9XXXXXXXXX</p>
+  <p><strong>Business Hours:</strong> 9:00 AM – 8:00 PM</p>
+
+  <a class="btn" href="tel:+919XXXXXXXXX">📞 Call Now</a>
+  <br><br>
+  <a class="btn" href="https://wa.me/91XXXXXXXXXX">💬 WhatsApp</a>
+</section>
+
+<footer>
+  © 2026 Sri Balaji Auto Spares | All Rights Reserved
+</footer>
+
+</body>
+</html>
